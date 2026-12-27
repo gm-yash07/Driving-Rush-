@@ -1,0 +1,6 @@
+{
+  "name": "Solis Coast",
+  "description": "Sun-drenched open-world coastal adventure with realistic 3D graphics, vehicle physics, drifts, stunt jumps, police chases, and street contracts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
